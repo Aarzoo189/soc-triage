@@ -1,0 +1,166 @@
+template_id,semantic_text,signature,title,wazuh_groups,mitre_technique,mitre_tactic,detector_source,component_category,n_alerts,dominant_phase,dominant_phase_share,cluster
+0,AMiner: CPU value deviates from average in monitoring logs.,,AMiner: CPU value deviates from average in monitoring logs.,,,,aminer,system_metric,176,benign,0.9489,-1
+1,AMiner: CPU value out of expected range in monitoring logs.,,AMiner: CPU value out of expected range in monitoring logs.,,,,aminer,system_metric,166,benign,0.9699,-1
+2,AMiner: High entropy in Apache Access referer.,,AMiner: High entropy in Apache Access referer.,,,,aminer,log_pattern,16,benign,1.0,12
+3,AMiner: High entropy in Apache Access request.,,AMiner: High entropy in Apache Access request.,,,,aminer,log_pattern,78,benign,0.6154,12
+4,AMiner: High entropy in Apache Access user agent.,,AMiner: High entropy in Apache Access user agent.,,,,aminer,log_pattern,16,benign,1.0,12
+5,AMiner: High entropy in DNS domain.,,AMiner: High entropy in DNS domain.,,,,aminer,log_pattern,1773,benign,0.9966,-1
+6,AMiner: New apparmor parameter combination in Audit logs.,,AMiner: New apparmor parameter combination in Audit logs.,,,,aminer,log_pattern,16,benign,1.0,-1
+7,AMiner: New characters in Apache Access referer.,,AMiner: New characters in Apache Access referer.,,,,aminer,log_pattern,110,benign,1.0,12
+8,AMiner: New characters in Apache Access request.,,AMiner: New characters in Apache Access request.,,,,aminer,log_pattern,10366,dirb,0.9563,12
+9,AMiner: New characters in DNS domain.,,AMiner: New characters in DNS domain.,,,,aminer,log_pattern,125,benign,0.952,-1
+10,AMiner: New cred_acq parameter combination in Audit logs.,,AMiner: New cred_acq parameter combination in Audit logs.,,,,aminer,log_pattern,77,benign,0.8442,11
+11,AMiner: New cred_disp parameter combination in Audit logs.,,AMiner: New cred_disp parameter combination in Audit logs.,,,,aminer,log_pattern,63,benign,0.8095,11
+12,AMiner: New cred_refr parameter combination in Audit logs.,,AMiner: New cred_refr parameter combination in Audit logs.,,,,aminer,log_pattern,25,benign,0.52,11
+13,AMiner: New event type.,,AMiner: New event type.,,,,aminer,log_pattern,7538,dirb,0.7072,-1
+14,AMiner: New ip address in DNS logs.,,AMiner: New ip address in DNS logs.,,,,aminer,log_pattern,1125,benign,0.9502,13
+15,AMiner: New login parameter combination in Audit logs.,,AMiner: New login parameter combination in Audit logs.,,,,aminer,log_pattern,60,benign,0.95,10
+16,AMiner: New query record in DNS logs.,,AMiner: New query record in DNS logs.,,,,aminer,log_pattern,48,benign,1.0,13
+17,AMiner: New request method in Apache Access log.,,AMiner: New request method in Apache Access log.,,,,aminer,log_pattern,27342,wpscan,0.9973,12
+18,AMiner: New service_start parameter combination in Audit logs.,,AMiner: New service_start parameter combination in Audit logs.,,,,aminer,log_pattern,196,benign,0.9439,10
+19,AMiner: New service_stop parameter combination in Audit logs.,,AMiner: New service_stop parameter combination in Audit logs.,,,,aminer,log_pattern,194,benign,0.9588,10
+20,AMiner: New status code in Apache Access log.,,AMiner: New status code in Apache Access log.,,,,aminer,log_pattern,3220,dirb,0.9146,12
+21,AMiner: New syscall parameter combination in Audit logs.,,AMiner: New syscall parameter combination in Audit logs.,,,,aminer,log_pattern,9,benign,0.8889,10
+22,AMiner: New user_acct parameter combination in Audit logs.,,AMiner: New user_acct parameter combination in Audit logs.,,,,aminer,log_pattern,363,benign,0.9587,10
+23,AMiner: New user_auth parameter combination in Audit logs.,,AMiner: New user_auth parameter combination in Audit logs.,,,,aminer,log_pattern,309,benign,0.9612,10
+24,AMiner: New user_cmd parameter combination in Audit logs.,,AMiner: New user_cmd parameter combination in Audit logs.,,,,aminer,log_pattern,28,benign,0.5714,10
+25,AMiner: New user_end parameter combination in Audit logs.,,AMiner: New user_end parameter combination in Audit logs.,,,,aminer,log_pattern,63,benign,0.8095,10
+26,AMiner: New user_login parameter combination in Audit logs.,,AMiner: New user_login parameter combination in Audit logs.,,,,aminer,log_pattern,18,benign,1.0,10
+27,AMiner: New user_start parameter combination in Audit logs.,,AMiner: New user_start parameter combination in Audit logs.,,,,aminer,log_pattern,88,benign,0.7386,10
+28,AMiner: Unusual occurrence frequencies of Apache Access logs.,,AMiner: Unusual occurrence frequencies of Apache Access logs.,,,,aminer,log_pattern,25,benign,0.8,12
+29,AMiner: Unusual occurrence frequencies of Apache Access request methods.,,AMiner: Unusual occurrence frequencies of Apache Access request methods.,,,,aminer,log_pattern,162,benign,0.8951,12
+30,AMiner: Unusual occurrence frequencies of DNS log events.,,AMiner: Unusual occurrence frequencies of DNS log events.,,,,aminer,log_pattern,421,benign,0.9857,13
+31,AMiner: Unusual occurrence frequencies of DNS query IPs.,,AMiner: Unusual occurrence frequencies of DNS query IPs.,,,,aminer,log_pattern,334,benign,0.985,13
+32,AMiner: Unusual occurrence frequencies of DNS query records.,,AMiner: Unusual occurrence frequencies of DNS query records.,,,,aminer,log_pattern,126,benign,1.0,13
+33,AMiner: Unusual occurrence frequencies of query records in DNS logs.,,AMiner: Unusual occurrence frequencies of query records in DNS logs.,,,,aminer,log_pattern,297,benign,0.9865,13
+34,"Apache: Attempt to access forbidden directory index. Tags: apache, web, access_denied. MITRE: Exploit Public-Facing Application (Initial Access).",,Apache: Attempt to access forbidden directory index.,apache|web|access_denied,Exploit Public-Facing Application,Initial Access,wazuh,wazuh_rule,338,dirb,0.9763,-1
+35,"Apache: Attempt to access forbidden file or directory. Tags: apache, web, access_denied.",,Apache: Attempt to access forbidden file or directory.,apache|web|access_denied,,,wazuh,wazuh_rule,2353,dirb,0.9494,-1
+36,"Auditd: SELinux permission check. Tags: audit, audit_selinux.",,Auditd: SELinux permission check.,audit|audit_selinux,,,wazuh,wazuh_rule,112,benign,1.0,-1
+37,"CMS (WordPress or Joomla) brute force attempt. Tags: web, appsec, attack. MITRE: Brute Force (Credential Access).",,CMS (WordPress or Joomla) brute force attempt.,web|appsec|attack,Brute Force,Credential Access,wazuh,wazuh_rule,3,wpscan,1.0,8
+38,"CMS (WordPress or Joomla) login attempt. Tags: web, appsec, attack. MITRE: Password Guessing (Credential Access).",,CMS (WordPress or Joomla) login attempt.,web|appsec|attack,Password Guessing,Credential Access,wazuh,wazuh_rule,408,benign,0.9044,8
+39,"ClamAV database update. Tags: clamd, freshclam, virus.",,ClamAV database update,clamd|freshclam|virus,,,wazuh,wazuh_rule,8407,benign,0.9831,-1
+40,"Common web attack. Tags: web, accesslog, attack. MITRE: Process Injection|File and Directory Discovery|Exploit Public-Facing Application (Defense Evasion, Privilege Escalation, Discovery, Initial Access).",,Common web attack.,web|accesslog|attack,Process Injection|File and Directory Discovery|Exploit Public-Facing Application,Defense Evasion|Privilege Escalation|Discovery|Initial Access,wazuh,wazuh_rule,730,dirb,0.9945,8
+41,"Dovecot Authentication Success. Tags: dovecot, authentication_success. MITRE: Valid Accounts (Defense Evasion, Persistence, Privilege Escalation, Initial Access).",,Dovecot Authentication Success.,dovecot|authentication_success,Valid Accounts,Defense Evasion|Persistence|Privilege Escalation|Initial Access,wazuh,wazuh_rule,276855,benign,0.9749,7
+42,"Dovecot Invalid User Login Attempt. Tags: dovecot, invalid_login, authentication_failed.",,Dovecot Invalid User Login Attempt.,dovecot|invalid_login|authentication_failed,,,wazuh,wazuh_rule,1103,benign,0.9864,7
+43,"Dovecot brute force attack (multiple auth failures). Tags: dovecot, authentication_failures. MITRE: Brute Force (Credential Access).",,Dovecot brute force attack (multiple auth failures).,dovecot|authentication_failures,Brute Force,Credential Access,wazuh,wazuh_rule,31,benign,1.0,7
+44,"First time this IDS alert is generated. Tags: ids, fts.",1:2001569:15,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,1,benign,1.0,31
+45,"First time this IDS alert is generated. Tags: ids, fts.",1:2011802:6,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,1,benign,1.0,25
+46,"First time this IDS alert is generated. Tags: ids, fts.",1:2013504:6,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,58,benign,0.931,5
+47,"First time this IDS alert is generated. Tags: ids, fts.",1:2014169:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,2,benign,1.0,-1
+48,"First time this IDS alert is generated. Tags: ids, fts.",1:2016149:2,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,4,benign,1.0,29
+49,"First time this IDS alert is generated. Tags: ids, fts.",1:2016150:2,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,2,benign,1.0,-1
+50,"First time this IDS alert is generated. Tags: ids, fts.",1:2016778:8,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,2,benign,1.0,14
+51,"First time this IDS alert is generated. Tags: ids, fts.",1:2024364:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,20,service_scans,1.0,23
+52,"First time this IDS alert is generated. Tags: ids, fts.",1:2025105:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,9,benign,1.0,26
+53,"First time this IDS alert is generated. Tags: ids, fts.",1:2025109:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,9,benign,1.0,22
+54,"First time this IDS alert is generated. Tags: ids, fts.",1:2027757:5,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,8,benign,1.0,18
+55,"First time this IDS alert is generated. Tags: ids, fts.",1:2027758:5,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,4,benign,1.0,16
+56,"First time this IDS alert is generated. Tags: ids, fts.",1:2027863:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,14,benign,1.0,30
+57,"First time this IDS alert is generated. Tags: ids, fts.",1:2027865:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,17,benign,1.0,15
+58,"First time this IDS alert is generated. Tags: ids, fts.",1:2029340:2,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,10,benign,1.0,17
+59,"First time this IDS alert is generated. Tags: ids, fts.",1:2029706:4,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,4,benign,1.0,19
+60,"First time this IDS alert is generated. Tags: ids, fts.",1:2029707:6,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,3,benign,1.0,27
+61,"First time this IDS alert is generated. Tags: ids, fts.",1:2029709:2,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,1,benign,1.0,24
+62,"First time this IDS alert is generated. Tags: ids, fts.",1:2220000:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,11,service_scans,1.0,1
+63,"First time this IDS alert is generated. Tags: ids, fts.",1:2220006:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,11,service_scans,1.0,0
+64,"First time this IDS alert is generated. Tags: ids, fts.",1:2221001:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,22,benign,1.0,28
+65,"First time this IDS alert is generated. Tags: ids, fts.",1:2221004:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,10,benign,0.9,4
+66,"First time this IDS alert is generated. Tags: ids, fts.",1:2221010:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,40,benign,0.95,3
+67,"First time this IDS alert is generated. Tags: ids, fts.",1:2230000:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,14,service_scans,1.0,20
+68,"First time this IDS alert is generated. Tags: ids, fts.",1:2230002:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,7,dirb,0.2857,32
+69,"First time this IDS alert is generated. Tags: ids, fts.",1:2230003:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,165,benign,0.9697,2
+70,"First time this IDS alert is generated. Tags: ids, fts.",1:2230010:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,170,benign,0.9647,21
+71,"First time this IDS alert is generated. Tags: ids, fts.",1:2230027:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,4,benign,1.0,-1
+72,"First time this IDS alert is generated. Tags: ids, fts.",1:2240001:1,First time this IDS alert is generated.,ids|fts,,,wazuh,ids_suricata,3,benign,1.0,31
+73,"First time user executed sudo. Tags: syslog, sudo. MITRE: Sudo and Sudo Caching (Privilege Escalation, Defense Evasion).",,First time user executed sudo.,syslog|sudo,Sudo and Sudo Caching,Privilege Escalation|Defense Evasion,wazuh,wazuh_rule,13,benign,0.5385,-1
+74,IDS event. Tags: ids.,1:2001569:15,IDS event.,ids,,,wazuh,ids_suricata,1,benign,1.0,31
+75,IDS event. Tags: ids.,1:2011802:6,IDS event.,ids,,,wazuh,ids_suricata,3,benign,1.0,25
+76,IDS event. Tags: ids.,1:2013504:6,IDS event.,ids,,,wazuh,ids_suricata,3167,benign,0.9899,5
+77,IDS event. Tags: ids.,1:2016149:2,IDS event.,ids,,,wazuh,ids_suricata,6,benign,1.0,29
+78,IDS event. Tags: ids.,1:2016778:8,IDS event.,ids,,,wazuh,ids_suricata,2,benign,1.0,14
+79,IDS event. Tags: ids.,1:2024364:4,IDS event.,ids,,,wazuh,ids_suricata,111,service_scans,1.0,23
+80,IDS event. Tags: ids.,1:2025105:4,IDS event.,ids,,,wazuh,ids_suricata,11,benign,1.0,26
+81,IDS event. Tags: ids.,1:2025109:4,IDS event.,ids,,,wazuh,ids_suricata,10,benign,1.0,22
+82,IDS event. Tags: ids.,1:2027757:5,IDS event.,ids,,,wazuh,ids_suricata,76,benign,1.0,18
+83,IDS event. Tags: ids.,1:2027758:5,IDS event.,ids,,,wazuh,ids_suricata,44,benign,1.0,16
+84,IDS event. Tags: ids.,1:2027863:4,IDS event.,ids,,,wazuh,ids_suricata,86535,benign,0.9887,30
+85,IDS event. Tags: ids.,1:2027865:4,IDS event.,ids,,,wazuh,ids_suricata,445,benign,0.9753,15
+86,IDS event. Tags: ids.,1:2029340:2,IDS event.,ids,,,wazuh,ids_suricata,2,benign,1.0,17
+87,IDS event. Tags: ids.,1:2029706:4,IDS event.,ids,,,wazuh,ids_suricata,42,benign,1.0,19
+88,IDS event. Tags: ids.,1:2029707:6,IDS event.,ids,,,wazuh,ids_suricata,15,benign,1.0,27
+89,IDS event. Tags: ids.,1:2029709:2,IDS event.,ids,,,wazuh,ids_suricata,26,benign,1.0,24
+90,IDS event. Tags: ids.,1:2220000:1,IDS event.,ids,,,wazuh,ids_suricata,7,service_scans,1.0,1
+91,IDS event. Tags: ids.,1:2220006:1,IDS event.,ids,,,wazuh,ids_suricata,7,service_scans,1.0,0
+92,IDS event. Tags: ids.,1:2221001:1,IDS event.,ids,,,wazuh,ids_suricata,5,benign,1.0,28
+93,IDS event. Tags: ids.,1:2221004:1,IDS event.,ids,,,wazuh,ids_suricata,2,benign,0.5,4
+94,IDS event. Tags: ids.,1:2221010:1,IDS event.,ids,,,wazuh,ids_suricata,329,benign,0.9726,3
+95,IDS event. Tags: ids.,1:2230000:1,IDS event.,ids,,,wazuh,ids_suricata,4,service_scans,1.0,20
+96,IDS event. Tags: ids.,1:2230002:1,IDS event.,ids,,,wazuh,ids_suricata,1,webshell,1.0,32
+97,IDS event. Tags: ids.,1:2230003:1,IDS event.,ids,,,wazuh,ids_suricata,102266,benign,0.9776,2
+98,IDS event. Tags: ids.,1:2230010:1,IDS event.,ids,,,wazuh,ids_suricata,101915,benign,0.9773,21
+99,Multiple IDS alerts for same id (ignoring now this id). Tags: ids.,1:2013504:6,Multiple IDS alerts for same id (ignoring now this id).,ids,,,wazuh,ids_suricata,1,benign,1.0,5
+100,Multiple IDS alerts for same id (ignoring now this id). Tags: ids.,1:2027863:4,Multiple IDS alerts for same id (ignoring now this id).,ids,,,wazuh,ids_suricata,991,benign,0.9929,30
+101,Multiple IDS alerts for same id (ignoring now this id). Tags: ids.,1:2230003:1,Multiple IDS alerts for same id (ignoring now this id).,ids,,,wazuh,ids_suricata,343,benign,0.9767,2
+102,Multiple IDS alerts for same id (ignoring now this id). Tags: ids.,1:2230010:1,Multiple IDS alerts for same id (ignoring now this id).,ids,,,wazuh,ids_suricata,130,benign,0.9846,21
+103,Multiple IDS alerts for same id. Tags: ids.,1:2013504:6,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,152,benign,1.0,5
+104,Multiple IDS alerts for same id. Tags: ids.,1:2024364:4,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,4,service_scans,1.0,23
+105,Multiple IDS alerts for same id. Tags: ids.,1:2027863:4,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,4067,benign,0.9926,30
+106,Multiple IDS alerts for same id. Tags: ids.,1:2027865:4,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,1,benign,1.0,15
+107,Multiple IDS alerts for same id. Tags: ids.,1:2029706:4,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,1,benign,1.0,19
+108,Multiple IDS alerts for same id. Tags: ids.,1:2221010:1,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,10,benign,1.0,3
+109,Multiple IDS alerts for same id. Tags: ids.,1:2230003:1,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,1933,benign,0.9757,2
+110,Multiple IDS alerts for same id. Tags: ids.,1:2230010:1,Multiple IDS alerts for same id.,ids,,,wazuh,ids_suricata,868,benign,0.9804,21
+111,Multiple IDS events from same source ip (ignoring now this srcip and id). Tags: ids.,1:2027863:4,Multiple IDS events from same source ip (ignoring now this srcip and id).,ids,,,wazuh,ids_suricata,2,benign,1.0,30
+112,Multiple IDS events from same source ip (ignoring now this srcip and id). Tags: ids.,1:2230003:1,Multiple IDS events from same source ip (ignoring now this srcip and id).,ids,,,wazuh,ids_suricata,8,benign,1.0,2
+113,Multiple IDS events from same source ip (ignoring now this srcip and id). Tags: ids.,1:2230010:1,Multiple IDS events from same source ip (ignoring now this srcip and id).,ids,,,wazuh,ids_suricata,192,benign,0.9792,21
+114,Multiple IDS events from same source ip. Tags: ids.,1:2013504:6,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,44,benign,0.9773,5
+115,Multiple IDS events from same source ip. Tags: ids.,1:2024364:4,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,3,service_scans,1.0,23
+116,Multiple IDS events from same source ip. Tags: ids.,1:2027757:5,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,1,benign,1.0,18
+117,Multiple IDS events from same source ip. Tags: ids.,1:2027863:4,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,152,benign,0.9934,30
+118,Multiple IDS events from same source ip. Tags: ids.,1:2027865:4,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,2,benign,1.0,15
+119,Multiple IDS events from same source ip. Tags: ids.,1:2029707:6,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,3,benign,1.0,27
+120,Multiple IDS events from same source ip. Tags: ids.,1:2230002:1,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,1,wpscan,1.0,32
+121,Multiple IDS events from same source ip. Tags: ids.,1:2230003:1,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,345,benign,0.9826,2
+122,Multiple IDS events from same source ip. Tags: ids.,1:2230010:1,Multiple IDS events from same source ip.,ids,,,wazuh,ids_suricata,1811,benign,0.9757,21
+123,"Multiple web server 400 error codes from same source ip. Tags: web, accesslog, web_scan, recon. MITRE: Vulnerability Scanning (Reconnaissance).",,Multiple web server 400 error codes from same source ip.,web|accesslog|web_scan|recon,Vulnerability Scanning,Reconnaissance,wazuh,wazuh_rule,121794,dirb,0.9835,9
+124,"PAM: Login session closed. Tags: pam, syslog.",,PAM: Login session closed.,pam|syslog,,,wazuh,wazuh_rule,98,benign,0.8367,6
+125,"PAM: Login session opened. Tags: pam, syslog, authentication_success. MITRE: Valid Accounts (Defense Evasion, Persistence, Privilege Escalation, Initial Access).",,PAM: Login session opened.,pam|syslog|authentication_success,Valid Accounts,Defense Evasion|Persistence|Privilege Escalation|Initial Access,wazuh,wazuh_rule,131,benign,0.771,6
+126,"PAM: Multiple failed logins in a small period of time. Tags: pam, syslog, authentication_failures. MITRE: Brute Force (Credential Access).",,PAM: Multiple failed logins in a small period of time.,pam|syslog|authentication_failures,Brute Force,Credential Access,wazuh,wazuh_rule,49,benign,1.0,6
+127,"PAM: User login failed. Tags: pam, syslog, authentication_failed. MITRE: Password Guessing (Credential Access).",,PAM: User login failed.,pam|syslog|authentication_failed,Password Guessing,Credential Access,wazuh,wazuh_rule,678,benign,0.9926,6
+128,"Successful sudo to ROOT executed. Tags: syslog, sudo. MITRE: Sudo and Sudo Caching (Privilege Escalation, Defense Evasion).",,Successful sudo to ROOT executed.,syslog|sudo,Sudo and Sudo Caching,Privilege Escalation|Defense Evasion,wazuh,wazuh_rule,22,privilege_escalation,0.8182,-1
+129,"Suricata: Alert - ET DNS DNS Lookup for localhost.DOMAIN.TLD. Tags: ids, suricata.",1:2011802:6,Suricata: Alert - ET DNS DNS Lookup for localhost.DOMAIN.TLD,ids|suricata,,,wazuh,ids_suricata,4,benign,1.0,25
+130,"Suricata: Alert - ET DNS Query for .cc TLD. Tags: ids, suricata.",1:2027758:5,Suricata: Alert - ET DNS Query for .cc TLD,ids|suricata,,,wazuh,ids_suricata,48,benign,1.0,16
+131,"Suricata: Alert - ET DNS Query for .su TLD (Soviet Union) Often Malware Related. Tags: ids, suricata.",1:2014169:4,Suricata: Alert - ET DNS Query for .su TLD (Soviet Union) Often Malware Related,ids|suricata,,,wazuh,ids_suricata,2,benign,1.0,-1
+132,"Suricata: Alert - ET DNS Query for .to TLD. Tags: ids, suricata.",1:2027757:5,Suricata: Alert - ET DNS Query for .to TLD,ids|suricata,,,wazuh,ids_suricata,85,benign,1.0,18
+133,"Suricata: Alert - ET DNS Query to a *.pw domain - Likely Hostile. Tags: ids, suricata.",1:2016778:8,Suricata: Alert - ET DNS Query to a *.pw domain - Likely Hostile,ids|suricata,,,wazuh,ids_suricata,4,benign,1.0,14
+134,"Suricata: Alert - ET HUNTING Possible COVID-19 Domain in SSL Certificate M2. Tags: ids, suricata.",1:2029706:4,Suricata: Alert - ET HUNTING Possible COVID-19 Domain in SSL Certificate M2,ids|suricata,,,wazuh,ids_suricata,47,benign,1.0,19
+135,"Suricata: Alert - ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1. Tags: ids, suricata.",1:2029709:2,Suricata: Alert - ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,ids|suricata,,,wazuh,ids_suricata,27,benign,1.0,24
+136,"Suricata: Alert - ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1. Tags: ids, suricata.",1:2029707:6,Suricata: Alert - ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1,ids|suricata,,,wazuh,ids_suricata,21,benign,1.0,27
+137,"Suricata: Alert - ET INFO DNS Query for Suspicious .ga Domain. Tags: ids, suricata.",1:2025105:4,Suricata: Alert - ET INFO DNS Query for Suspicious .ga Domain,ids|suricata,,,wazuh,ids_suricata,20,benign,1.0,26
+138,"Suricata: Alert - ET INFO Observed DNS Query to .biz TLD. Tags: ids, suricata.",1:2027863:4,Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,ids|suricata,,,wazuh,ids_suricata,91761,benign,0.9889,30
+139,"Suricata: Alert - ET INFO Observed DNS Query to .cloud TLD. Tags: ids, suricata.",1:2027865:4,Suricata: Alert - ET INFO Observed DNS Query to .cloud TLD,ids|suricata,,,wazuh,ids_suricata,464,benign,0.9763,15
+140,"Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Request). Tags: ids, suricata.",1:2016149:2,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Request),ids|suricata,,,wazuh,ids_suricata,10,benign,1.0,29
+141,"Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Response). Tags: ids, suricata.",1:2016150:2,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Response),ids|suricata,,,wazuh,ids_suricata,2,benign,1.0,-1
+142,"Suricata: Alert - ET INFO Suspicious Domain (*.ga) in TLS SNI. Tags: ids, suricata.",1:2025109:4,Suricata: Alert - ET INFO Suspicious Domain (*.ga) in TLS SNI,ids|suricata,,,wazuh,ids_suricata,19,benign,1.0,22
+143,"Suricata: Alert - ET INFO TLS Handshake Failure. Tags: ids, suricata.",1:2029340:2,Suricata: Alert - ET INFO TLS Handshake Failure,ids|suricata,,,wazuh,ids_suricata,12,benign,1.0,17
+144,"Suricata: Alert - ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management. Tags: ids, suricata.",1:2013504:6,Suricata: Alert - ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,ids|suricata,,,wazuh,ids_suricata,3422,benign,0.9892,5
+145,"Suricata: Alert - ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection. Tags: ids, suricata.",1:2001569:15,Suricata: Alert - ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection,ids|suricata,,,wazuh,ids_suricata,2,benign,1.0,31
+146,"Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed. Tags: ids, suricata.",1:2024364:4,Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,ids|suricata,,,wazuh,ids_suricata,138,service_scans,1.0,23
+147,"Suricata: Alert - SURICATA DNS Unsolicited response. Tags: ids, suricata.",1:2240001:1,Suricata: Alert - SURICATA DNS Unsolicited response,ids|suricata,,,wazuh,ids_suricata,3,benign,1.0,31
+148,"Suricata: Alert - SURICATA HTTP gzip decompression failed. Tags: ids, suricata.",1:2221001:1,Suricata: Alert - SURICATA HTTP gzip decompression failed,ids|suricata,,,wazuh,ids_suricata,27,benign,1.0,28
+149,"Suricata: Alert - SURICATA HTTP invalid response chunk len. Tags: ids, suricata.",1:2221004:1,Suricata: Alert - SURICATA HTTP invalid response chunk len,ids|suricata,,,wazuh,ids_suricata,12,benign,0.8333,4
+150,"Suricata: Alert - SURICATA HTTP unable to match response to request. Tags: ids, suricata.",1:2221010:1,Suricata: Alert - SURICATA HTTP unable to match response to request,ids|suricata,,,wazuh,ids_suricata,379,benign,0.971,3
+151,"Suricata: Alert - SURICATA SMTP invalid reply. Tags: ids, suricata.",1:2220000:1,Suricata: Alert - SURICATA SMTP invalid reply,ids|suricata,,,wazuh,ids_suricata,18,service_scans,1.0,1
+152,"Suricata: Alert - SURICATA SMTP no server welcome message. Tags: ids, suricata.",1:2220006:1,Suricata: Alert - SURICATA SMTP no server welcome message,ids|suricata,,,wazuh,ids_suricata,18,service_scans,1.0,0
+153,"Suricata: Alert - SURICATA TLS certificate invalid der. Tags: ids, suricata.",1:2230027:1,Suricata: Alert - SURICATA TLS certificate invalid der,ids|suricata,,,wazuh,ids_suricata,4,benign,1.0,-1
+154,"Suricata: Alert - SURICATA TLS invalid SSLv2 header. Tags: ids, suricata.",1:2230000:1,Suricata: Alert - SURICATA TLS invalid SSLv2 header,ids|suricata,,,wazuh,ids_suricata,18,service_scans,1.0,20
+155,"Suricata: Alert - SURICATA TLS invalid handshake message. Tags: ids, suricata.",1:2230003:1,Suricata: Alert - SURICATA TLS invalid handshake message,ids|suricata,,,wazuh,ids_suricata,105016,benign,0.9776,2
+156,"Suricata: Alert - SURICATA TLS invalid record type. Tags: ids, suricata.",1:2230002:1,Suricata: Alert - SURICATA TLS invalid record type,ids|suricata,,,wazuh,ids_suricata,9,webshell,0.3333,32
+157,"Suricata: Alert - SURICATA TLS invalid record/traffic. Tags: ids, suricata.",1:2230010:1,Suricata: Alert - SURICATA TLS invalid record/traffic,ids|suricata,,,wazuh,ids_suricata,105043,benign,0.9773,21
+158,"Suspicious URL access. Tags: web, appsec, attack. MITRE: Process Injection (Defense Evasion, Privilege Escalation).",,Suspicious URL access.,web|appsec|attack,Process Injection,Defense Evasion|Privilege Escalation,wazuh,wazuh_rule,1876,dirb,0.9733,8
+159,"User successfully changed UID. Tags: syslog, su, authentication_success. MITRE: Valid Accounts (Defense Evasion, Persistence, Privilege Escalation, Initial Access).",,User successfully changed UID.,syslog|su|authentication_success,Valid Accounts,Defense Evasion|Persistence|Privilege Escalation|Initial Access,wazuh,wazuh_rule,8,privilege_escalation,0.625,-1
+160,"Web server 400 error code. Tags: web, accesslog, attack.",,Web server 400 error code.,web|accesslog|attack,,,wazuh,wazuh_rule,1571313,dirb,0.9832,9
+161,"Web server 500 error code (Internal Error). Tags: web, accesslog, system_error.",,Web server 500 error code (Internal Error).,web|accesslog|system_error,,,wazuh,wazuh_rule,67,wpscan,0.4478,9
+162,"sshd: authentication success. Tags: syslog, sshd, authentication_success. MITRE: Valid Accounts|Remote Services (Defense Evasion, Persistence, Privilege Escalation, Initial Access, Lateral Movement).",,sshd: authentication success.,syslog|sshd|authentication_success,Valid Accounts|Remote Services,Defense Evasion|Persistence|Privilege Escalation|Initial Access|Lateral Movement,wazuh,wazuh_rule,46,benign,1.0,6
+163,"sshd: insecure connection attempt (scan). Tags: syslog, sshd, recon. MITRE: SSH (Lateral Movement).",,sshd: insecure connection attempt (scan).,syslog|sshd|recon,SSH,Lateral Movement,wazuh,wazuh_rule,44,service_scans,1.0,6
+164,"syslog: User authentication failure. Tags: syslog, access_control, authentication_failed.",,syslog: User authentication failure.,syslog|access_control|authentication_failed,,,wazuh,wazuh_rule,426,benign,0.9765,6

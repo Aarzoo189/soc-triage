@@ -1,0 +1,156 @@
+{
+  "raw_total": 2655821,
+  "exact_duplicates_dropped": 585,
+  "rows_written": 2655236,
+  "columns": 40,
+  "per_file": [
+    {
+      "scenario": "fox",
+      "detector": "aminer",
+      "raw": 10581,
+      "exact_duplicates": 21,
+      "written": 10560
+    },
+    {
+      "scenario": "fox",
+      "detector": "wazuh",
+      "raw": 462523,
+      "exact_duplicates": 0,
+      "written": 462523
+    },
+    {
+      "scenario": "harrison",
+      "detector": "aminer",
+      "raw": 10194,
+      "exact_duplicates": 8,
+      "written": 10186
+    },
+    {
+      "scenario": "harrison",
+      "detector": "wazuh",
+      "raw": 583754,
+      "exact_duplicates": 0,
+      "written": 583754
+    },
+    {
+      "scenario": "russellmitchell",
+      "detector": "aminer",
+      "raw": 4056,
+      "exact_duplicates": 34,
+      "written": 4022
+    },
+    {
+      "scenario": "russellmitchell",
+      "detector": "wazuh",
+      "raw": 41488,
+      "exact_duplicates": 0,
+      "written": 41488
+    },
+    {
+      "scenario": "santos",
+      "detector": "aminer",
+      "raw": 4266,
+      "exact_duplicates": 10,
+      "written": 4256
+    },
+    {
+      "scenario": "santos",
+      "detector": "wazuh",
+      "raw": 126513,
+      "exact_duplicates": 0,
+      "written": 126513
+    },
+    {
+      "scenario": "shaw",
+      "detector": "aminer",
+      "raw": 2243,
+      "exact_duplicates": 211,
+      "written": 2032
+    },
+    {
+      "scenario": "shaw",
+      "detector": "wazuh",
+      "raw": 68539,
+      "exact_duplicates": 0,
+      "written": 68539
+    },
+    {
+      "scenario": "wardbeck",
+      "detector": "aminer",
+      "raw": 3053,
+      "exact_duplicates": 267,
+      "written": 2786
+    },
+    {
+      "scenario": "wardbeck",
+      "detector": "wazuh",
+      "raw": 88204,
+      "exact_duplicates": 0,
+      "written": 88204
+    },
+    {
+      "scenario": "wheeler",
+      "detector": "aminer",
+      "raw": 12222,
+      "exact_duplicates": 17,
+      "written": 12205
+    },
+    {
+      "scenario": "wheeler",
+      "detector": "wazuh",
+      "raw": 603939,
+      "exact_duplicates": 0,
+      "written": 603939
+    },
+    {
+      "scenario": "wilson",
+      "detector": "aminer",
+      "raw": 8943,
+      "exact_duplicates": 17,
+      "written": 8926
+    },
+    {
+      "scenario": "wilson",
+      "detector": "wazuh",
+      "raw": 625303,
+      "exact_duplicates": 0,
+      "written": 625303
+    }
+  ],
+  "attack_phase": {
+    "dirb": 1690141,
+    "benign": 890817,
+    "wpscan": 54928,
+    "dnsteal": 8630,
+    "cracking": 5359,
+    "service_scans": 2193,
+    "network_scans": 1576,
+    "wpscan|dirb": 681,
+    "privilege_escalation": 352,
+    "service_scans|dirb": 271,
+    "webshell": 121,
+    "reverse_shell": 82,
+    "network_scans|service_scans": 39,
+    "service_stop": 21,
+    "reverse_shell|privilege_escalation": 19,
+    "webshell|cracking": 6
+  },
+  "component_category": {
+    "wazuh_rule": 1986905,
+    "ids_suricata": 613358,
+    "log_pattern": 54631,
+    "system_metric": 342
+  },
+  "missing_timestamp_rows": {},
+  "aminer_invalid_rows": {},
+  "aminer_training_mode_rows": {
+    "fox": 824,
+    "harrison": 539,
+    "russellmitchell": 400,
+    "santos": 524,
+    "shaw": 408,
+    "wardbeck": 750,
+    "wheeler": 563,
+    "wilson": 731
+  }
+}

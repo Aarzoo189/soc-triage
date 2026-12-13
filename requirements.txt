@@ -1,0 +1,14 @@
+altair==6.3.0
+charset-normalizer==3.5.2
+fpdf2==2.9.0
+hdbscan==0.8.44
+joblib==1.6.0
+numpy==2.4.6
+pandas==3.0.6
+pdfplumber==0.11.10
+pyarrow==26.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+sentence-transformers==6.1.0
+streamlit==1.66.1
+umap-learn==0.5.12

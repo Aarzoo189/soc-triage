@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+# raw data set: download it (README)
+AI-SOC-TRIAGE/
+dataset_csv/
+soc_outputs/mitre/enterprise-attack.json
+# large or private files written by the pipeline and the dashboard
+*.parquet
+soc_outputs/uploads/
+soc_outputs/test_uploads/
+soc_outputs/alert_*.npy
+soc_outputs/severity/run_*/
+soc_outputs/severity/robustness/
+soc_outputs/rag/rating_pack/
+soc_outputs/rag/llm_cache.json

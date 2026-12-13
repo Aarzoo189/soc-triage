@@ -1,0 +1,289 @@
+model,labels,ranking,K,is_model_queue_size,late_in_top_k,late_recall
+v1 (28 features),original,severity model,500,False,135,0.009252912954078136
+v1 (28 features),original,severity model,1000,False,159,0.01089787525702536
+v1 (28 features),original,severity model,2000,False,178,0.012200137080191912
+v1 (28 features),original,severity model,3972,False,239,0.016381082933516106
+v1 (28 features),original,severity model,5000,False,390,0.026730637422892393
+v1 (28 features),original,severity model,7656,True,623,0.042700479780671693
+v1 (28 features),original,severity model,8301,False,638,0.04372858122001371
+v1 (28 features),original,severity model,10000,False,766,0.052501713502398906
+v1 (28 features),original,severity model,15000,False,849,0.058190541466758054
+v1 (28 features),original,severity model,25000,False,1205,0.08259081562714188
+v1 (28 features),original,severity model,50000,False,1563,0.10712816997943797
+v1 (28 features),original,severity model,100000,False,1563,0.10712816997943797
+v1 (28 features),original,Wazuh rule level,500,False,3,0.00020562028786840302
+v1 (28 features),original,Wazuh rule level,1000,False,8,0.0005483207676490747
+v1 (28 features),original,Wazuh rule level,2000,False,17,0.0011651816312542838
+v1 (28 features),original,Wazuh rule level,3972,False,17,0.0011651816312542838
+v1 (28 features),original,Wazuh rule level,5000,False,18,0.001233721727210418
+v1 (28 features),original,Wazuh rule level,7656,True,23,0.0015764222069910897
+v1 (28 features),original,Wazuh rule level,8301,False,24,0.0016449623029472242
+v1 (28 features),original,Wazuh rule level,10000,False,25,0.0017135023989033585
+v1 (28 features),original,Wazuh rule level,15000,False,32,0.0021932830705962986
+v1 (28 features),original,Wazuh rule level,25000,False,38,0.0026045236463331047
+v1 (28 features),original,Wazuh rule level,50000,False,60,0.00411240575736806
+v1 (28 features),original,Wazuh rule level,100000,False,100,0.006854009595613434
+v1 (28 features),original,template prior,500,False,145,0.009938313913639479
+v1 (28 features),original,template prior,1000,False,200,0.013708019191226868
+v1 (28 features),original,template prior,2000,False,215,0.014736120630568882
+v1 (28 features),original,template prior,3972,False,267,0.01830020562028787
+v1 (28 features),original,template prior,5000,False,274,0.01877998629198081
+v1 (28 features),original,template prior,7656,True,286,0.01960246744345442
+v1 (28 features),original,template prior,8301,False,287,0.019671007539410555
+v1 (28 features),original,template prior,10000,False,293,0.02008224811514736
+v1 (28 features),original,template prior,15000,False,316,0.021658670322138453
+v1 (28 features),original,template prior,25000,False,346,0.02371487320082248
+v1 (28 features),original,template prior,50000,False,438,0.03002056202878684
+v1 (28 features),original,template prior,100000,False,1028,0.0704592186429061
+v1 (28 features),original,source alert count (10 min),500,False,0,0.0
+v1 (28 features),original,source alert count (10 min),1000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),2000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),3972,False,0,0.0
+v1 (28 features),original,source alert count (10 min),5000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),7656,True,0,0.0
+v1 (28 features),original,source alert count (10 min),8301,False,0,0.0
+v1 (28 features),original,source alert count (10 min),10000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),15000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),25000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),50000,False,0,0.0
+v1 (28 features),original,source alert count (10 min),100000,False,0,0.0
+v1 (28 features),refined,severity model,500,False,135,0.21226415094339623
+v1 (28 features),refined,severity model,1000,False,159,0.25
+v1 (28 features),refined,severity model,2000,False,178,0.279874213836478
+v1 (28 features),refined,severity model,3972,False,190,0.29874213836477986
+v1 (28 features),refined,severity model,5000,False,215,0.3380503144654088
+v1 (28 features),refined,severity model,7656,True,229,0.360062893081761
+v1 (28 features),refined,severity model,8301,False,232,0.36477987421383645
+v1 (28 features),refined,severity model,10000,False,236,0.3710691823899371
+v1 (28 features),refined,severity model,15000,False,247,0.38836477987421386
+v1 (28 features),refined,severity model,25000,False,280,0.44025157232704404
+v1 (28 features),refined,severity model,50000,False,339,0.5330188679245284
+v1 (28 features),refined,severity model,100000,False,339,0.5330188679245284
+v1 (28 features),refined,Wazuh rule level,500,False,0,0.0
+v1 (28 features),refined,Wazuh rule level,1000,False,2,0.0031446540880503146
+v1 (28 features),refined,Wazuh rule level,2000,False,4,0.006289308176100629
+v1 (28 features),refined,Wazuh rule level,3972,False,4,0.006289308176100629
+v1 (28 features),refined,Wazuh rule level,5000,False,4,0.006289308176100629
+v1 (28 features),refined,Wazuh rule level,7656,True,5,0.007861635220125786
+v1 (28 features),refined,Wazuh rule level,8301,False,6,0.009433962264150943
+v1 (28 features),refined,Wazuh rule level,10000,False,6,0.009433962264150943
+v1 (28 features),refined,Wazuh rule level,15000,False,9,0.014150943396226415
+v1 (28 features),refined,Wazuh rule level,25000,False,12,0.018867924528301886
+v1 (28 features),refined,Wazuh rule level,50000,False,19,0.029874213836477988
+v1 (28 features),refined,Wazuh rule level,100000,False,28,0.0440251572327044
+v1 (28 features),refined,template prior,500,False,145,0.2279874213836478
+v1 (28 features),refined,template prior,1000,False,200,0.31446540880503143
+v1 (28 features),refined,template prior,2000,False,214,0.33647798742138363
+v1 (28 features),refined,template prior,3972,False,269,0.4229559748427673
+v1 (28 features),refined,template prior,5000,False,271,0.4261006289308176
+v1 (28 features),refined,template prior,7656,True,283,0.4449685534591195
+v1 (28 features),refined,template prior,8301,False,285,0.4481132075471698
+v1 (28 features),refined,template prior,10000,False,293,0.4606918238993711
+v1 (28 features),refined,template prior,15000,False,385,0.6053459119496856
+v1 (28 features),refined,template prior,25000,False,447,0.7028301886792453
+v1 (28 features),refined,template prior,50000,False,451,0.7091194968553459
+v1 (28 features),refined,template prior,100000,False,451,0.7091194968553459
+v1 (28 features),refined,source alert count (10 min),500,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),1000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),2000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),3972,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),5000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),7656,True,0,0.0
+v1 (28 features),refined,source alert count (10 min),8301,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),10000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),15000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),25000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),50000,False,0,0.0
+v1 (28 features),refined,source alert count (10 min),100000,False,0,0.0
+v2 (50 features),original,severity model,500,False,176,0.012063056888279643
+v2 (50 features),original,severity model,1000,False,197,0.013502398903358465
+v2 (50 features),original,severity model,2000,False,214,0.014667580534612748
+v2 (50 features),original,severity model,3972,False,306,0.020973269362577106
+v2 (50 features),original,severity model,5000,False,462,0.031665524331734064
+v2 (50 features),original,severity model,7656,False,607,0.041603838245373545
+v2 (50 features),original,severity model,8301,True,638,0.04372858122001371
+v2 (50 features),original,severity model,10000,False,760,0.0520904729266621
+v2 (50 features),original,severity model,15000,False,840,0.05757368060315284
+v2 (50 features),original,severity model,25000,False,1234,0.08457847840986978
+v2 (50 features),original,severity model,50000,False,1669,0.11439342015078821
+v2 (50 features),original,severity model,100000,False,1669,0.11439342015078821
+v2 (50 features),original,Wazuh rule level,500,False,3,0.00020562028786840302
+v2 (50 features),original,Wazuh rule level,1000,False,8,0.0005483207676490747
+v2 (50 features),original,Wazuh rule level,2000,False,17,0.0011651816312542838
+v2 (50 features),original,Wazuh rule level,3972,False,17,0.0011651816312542838
+v2 (50 features),original,Wazuh rule level,5000,False,18,0.001233721727210418
+v2 (50 features),original,Wazuh rule level,7656,False,23,0.0015764222069910897
+v2 (50 features),original,Wazuh rule level,8301,True,24,0.0016449623029472242
+v2 (50 features),original,Wazuh rule level,10000,False,25,0.0017135023989033585
+v2 (50 features),original,Wazuh rule level,15000,False,32,0.0021932830705962986
+v2 (50 features),original,Wazuh rule level,25000,False,38,0.0026045236463331047
+v2 (50 features),original,Wazuh rule level,50000,False,60,0.00411240575736806
+v2 (50 features),original,Wazuh rule level,100000,False,100,0.006854009595613434
+v2 (50 features),original,template prior,500,False,145,0.009938313913639479
+v2 (50 features),original,template prior,1000,False,200,0.013708019191226868
+v2 (50 features),original,template prior,2000,False,215,0.014736120630568882
+v2 (50 features),original,template prior,3972,False,267,0.01830020562028787
+v2 (50 features),original,template prior,5000,False,274,0.01877998629198081
+v2 (50 features),original,template prior,7656,False,286,0.01960246744345442
+v2 (50 features),original,template prior,8301,True,287,0.019671007539410555
+v2 (50 features),original,template prior,10000,False,293,0.02008224811514736
+v2 (50 features),original,template prior,15000,False,316,0.021658670322138453
+v2 (50 features),original,template prior,25000,False,346,0.02371487320082248
+v2 (50 features),original,template prior,50000,False,438,0.03002056202878684
+v2 (50 features),original,template prior,100000,False,1028,0.0704592186429061
+v2 (50 features),original,source alert count (10 min),500,False,0,0.0
+v2 (50 features),original,source alert count (10 min),1000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),2000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),3972,False,0,0.0
+v2 (50 features),original,source alert count (10 min),5000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),7656,False,0,0.0
+v2 (50 features),original,source alert count (10 min),8301,True,0,0.0
+v2 (50 features),original,source alert count (10 min),10000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),15000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),25000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),50000,False,0,0.0
+v2 (50 features),original,source alert count (10 min),100000,False,0,0.0
+v2 (50 features),refined,severity model,500,False,176,0.27672955974842767
+v2 (50 features),refined,severity model,1000,False,197,0.30974842767295596
+v2 (50 features),refined,severity model,2000,False,214,0.33647798742138363
+v2 (50 features),refined,severity model,3972,False,234,0.36792452830188677
+v2 (50 features),refined,severity model,5000,False,264,0.41509433962264153
+v2 (50 features),refined,severity model,7656,False,279,0.4386792452830189
+v2 (50 features),refined,severity model,8301,True,282,0.44339622641509435
+v2 (50 features),refined,severity model,10000,False,290,0.4559748427672956
+v2 (50 features),refined,severity model,15000,False,305,0.47955974842767296
+v2 (50 features),refined,severity model,25000,False,325,0.5110062893081762
+v2 (50 features),refined,severity model,50000,False,352,0.5534591194968553
+v2 (50 features),refined,severity model,100000,False,352,0.5534591194968553
+v2 (50 features),refined,Wazuh rule level,500,False,0,0.0
+v2 (50 features),refined,Wazuh rule level,1000,False,2,0.0031446540880503146
+v2 (50 features),refined,Wazuh rule level,2000,False,4,0.006289308176100629
+v2 (50 features),refined,Wazuh rule level,3972,False,4,0.006289308176100629
+v2 (50 features),refined,Wazuh rule level,5000,False,4,0.006289308176100629
+v2 (50 features),refined,Wazuh rule level,7656,False,5,0.007861635220125786
+v2 (50 features),refined,Wazuh rule level,8301,True,6,0.009433962264150943
+v2 (50 features),refined,Wazuh rule level,10000,False,6,0.009433962264150943
+v2 (50 features),refined,Wazuh rule level,15000,False,9,0.014150943396226415
+v2 (50 features),refined,Wazuh rule level,25000,False,12,0.018867924528301886
+v2 (50 features),refined,Wazuh rule level,50000,False,19,0.029874213836477988
+v2 (50 features),refined,Wazuh rule level,100000,False,28,0.0440251572327044
+v2 (50 features),refined,template prior,500,False,145,0.2279874213836478
+v2 (50 features),refined,template prior,1000,False,200,0.31446540880503143
+v2 (50 features),refined,template prior,2000,False,214,0.33647798742138363
+v2 (50 features),refined,template prior,3972,False,269,0.4229559748427673
+v2 (50 features),refined,template prior,5000,False,271,0.4261006289308176
+v2 (50 features),refined,template prior,7656,False,283,0.4449685534591195
+v2 (50 features),refined,template prior,8301,True,285,0.4481132075471698
+v2 (50 features),refined,template prior,10000,False,293,0.4606918238993711
+v2 (50 features),refined,template prior,15000,False,385,0.6053459119496856
+v2 (50 features),refined,template prior,25000,False,447,0.7028301886792453
+v2 (50 features),refined,template prior,50000,False,451,0.7091194968553459
+v2 (50 features),refined,template prior,100000,False,451,0.7091194968553459
+v2 (50 features),refined,source alert count (10 min),500,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),1000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),2000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),3972,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),5000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),7656,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),8301,True,0,0.0
+v2 (50 features),refined,source alert count (10 min),10000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),15000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),25000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),50000,False,0,0.0
+v2 (50 features),refined,source alert count (10 min),100000,False,0,0.0
+v2 trained on refined labels,original,severity model,500,False,231,0.015832762165867032
+v2 trained on refined labels,original,severity model,1000,False,254,0.01740918437285812
+v2 trained on refined labels,original,severity model,2000,False,280,0.019191226867717615
+v2 trained on refined labels,original,severity model,3972,True,386,0.026456477039067856
+v2 trained on refined labels,original,severity model,5000,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,7656,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,8301,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,10000,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,15000,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,25000,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,50000,False,397,0.027210418094585333
+v2 trained on refined labels,original,severity model,100000,False,397,0.027210418094585333
+v2 trained on refined labels,original,Wazuh rule level,500,False,3,0.00020562028786840302
+v2 trained on refined labels,original,Wazuh rule level,1000,False,8,0.0005483207676490747
+v2 trained on refined labels,original,Wazuh rule level,2000,False,17,0.0011651816312542838
+v2 trained on refined labels,original,Wazuh rule level,3972,True,17,0.0011651816312542838
+v2 trained on refined labels,original,Wazuh rule level,5000,False,18,0.001233721727210418
+v2 trained on refined labels,original,Wazuh rule level,7656,False,23,0.0015764222069910897
+v2 trained on refined labels,original,Wazuh rule level,8301,False,24,0.0016449623029472242
+v2 trained on refined labels,original,Wazuh rule level,10000,False,25,0.0017135023989033585
+v2 trained on refined labels,original,Wazuh rule level,15000,False,32,0.0021932830705962986
+v2 trained on refined labels,original,Wazuh rule level,25000,False,38,0.0026045236463331047
+v2 trained on refined labels,original,Wazuh rule level,50000,False,60,0.00411240575736806
+v2 trained on refined labels,original,Wazuh rule level,100000,False,100,0.006854009595613434
+v2 trained on refined labels,original,template prior,500,False,145,0.009938313913639479
+v2 trained on refined labels,original,template prior,1000,False,200,0.013708019191226868
+v2 trained on refined labels,original,template prior,2000,False,215,0.014736120630568882
+v2 trained on refined labels,original,template prior,3972,True,267,0.01830020562028787
+v2 trained on refined labels,original,template prior,5000,False,274,0.01877998629198081
+v2 trained on refined labels,original,template prior,7656,False,286,0.01960246744345442
+v2 trained on refined labels,original,template prior,8301,False,287,0.019671007539410555
+v2 trained on refined labels,original,template prior,10000,False,293,0.02008224811514736
+v2 trained on refined labels,original,template prior,15000,False,316,0.021658670322138453
+v2 trained on refined labels,original,template prior,25000,False,346,0.02371487320082248
+v2 trained on refined labels,original,template prior,50000,False,438,0.03002056202878684
+v2 trained on refined labels,original,template prior,100000,False,1028,0.0704592186429061
+v2 trained on refined labels,original,source alert count (10 min),500,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),1000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),2000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),3972,True,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),5000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),7656,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),8301,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),10000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),15000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),25000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),50000,False,0,0.0
+v2 trained on refined labels,original,source alert count (10 min),100000,False,0,0.0
+v2 trained on refined labels,refined,severity model,500,False,231,0.3632075471698113
+v2 trained on refined labels,refined,severity model,1000,False,254,0.39937106918238996
+v2 trained on refined labels,refined,severity model,2000,False,278,0.4371069182389937
+v2 trained on refined labels,refined,severity model,3972,True,361,0.5676100628930818
+v2 trained on refined labels,refined,severity model,5000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,7656,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,8301,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,10000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,15000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,25000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,50000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,severity model,100000,False,370,0.5817610062893082
+v2 trained on refined labels,refined,Wazuh rule level,500,False,0,0.0
+v2 trained on refined labels,refined,Wazuh rule level,1000,False,2,0.0031446540880503146
+v2 trained on refined labels,refined,Wazuh rule level,2000,False,4,0.006289308176100629
+v2 trained on refined labels,refined,Wazuh rule level,3972,True,4,0.006289308176100629
+v2 trained on refined labels,refined,Wazuh rule level,5000,False,4,0.006289308176100629
+v2 trained on refined labels,refined,Wazuh rule level,7656,False,5,0.007861635220125786
+v2 trained on refined labels,refined,Wazuh rule level,8301,False,6,0.009433962264150943
+v2 trained on refined labels,refined,Wazuh rule level,10000,False,6,0.009433962264150943
+v2 trained on refined labels,refined,Wazuh rule level,15000,False,9,0.014150943396226415
+v2 trained on refined labels,refined,Wazuh rule level,25000,False,12,0.018867924528301886
+v2 trained on refined labels,refined,Wazuh rule level,50000,False,19,0.029874213836477988
+v2 trained on refined labels,refined,Wazuh rule level,100000,False,28,0.0440251572327044
+v2 trained on refined labels,refined,template prior,500,False,145,0.2279874213836478
+v2 trained on refined labels,refined,template prior,1000,False,200,0.31446540880503143
+v2 trained on refined labels,refined,template prior,2000,False,214,0.33647798742138363
+v2 trained on refined labels,refined,template prior,3972,True,269,0.4229559748427673
+v2 trained on refined labels,refined,template prior,5000,False,271,0.4261006289308176
+v2 trained on refined labels,refined,template prior,7656,False,283,0.4449685534591195
+v2 trained on refined labels,refined,template prior,8301,False,285,0.4481132075471698
+v2 trained on refined labels,refined,template prior,10000,False,293,0.4606918238993711
+v2 trained on refined labels,refined,template prior,15000,False,385,0.6053459119496856
+v2 trained on refined labels,refined,template prior,25000,False,447,0.7028301886792453
+v2 trained on refined labels,refined,template prior,50000,False,451,0.7091194968553459
+v2 trained on refined labels,refined,template prior,100000,False,451,0.7091194968553459
+v2 trained on refined labels,refined,source alert count (10 min),500,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),1000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),2000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),3972,True,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),5000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),7656,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),8301,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),10000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),15000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),25000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),50000,False,0,0.0
+v2 trained on refined labels,refined,source alert count (10 min),100000,False,0,0.0

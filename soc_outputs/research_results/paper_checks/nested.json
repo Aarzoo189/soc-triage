@@ -1,0 +1,121 @@
+{
+  "model": "v2 trained on refined labels (threshold 5), scored on refined labels",
+  "cross_fitted": {
+    "high_critical": 3972,
+    "hc_late_alerts": 361,
+    "hc_precision_late": 0.09088620342396778,
+    "hc_recall_late": 0.5676100628930818,
+    "incident_precision_late": 0.09090909090909091,
+    "incident_recall_late": 0.7349397590361446,
+    "tier_counts": {
+      "medium": 1788908,
+      "low": 862356,
+      "critical": 2456,
+      "high": 1516
+    },
+    "calibrated_mid_range_abs_gap": 0.013674743159654895,
+    "calibrated_mid_range_alerts": 3061,
+    "brier_calibrated": 0.0008660586241215785
+  },
+  "nested": {
+    "high_critical": 4384,
+    "hc_late_alerts": 365,
+    "hc_precision_late": 0.083257299270073,
+    "hc_recall_late": 0.5738993710691824,
+    "incident_precision_late": 0.08759124087591241,
+    "incident_recall_late": 0.7228915662650602,
+    "tier_counts": {
+      "medium": 1795255,
+      "low": 855597,
+      "critical": 2738,
+      "high": 1646
+    },
+    "calibrated_mid_range_abs_gap": 0.08132588711554606,
+    "calibrated_mid_range_alerts": 3317,
+    "brier_calibrated": 0.0008702040017853636
+  },
+  "tier_agreement": 0.9965317583823058,
+  "cutoffs": {
+    "fox": {
+      "nested": {
+        "possible": -8.057292807112518,
+        "confident": -4.993819906543991
+      },
+      "cross_fitted": {
+        "possible": -8.152188736796921,
+        "confident": -5.066856636585857
+      }
+    },
+    "harrison": {
+      "nested": {
+        "possible": -9.038896457685162,
+        "confident": -5.863114482029988
+      },
+      "cross_fitted": {
+        "possible": -7.925150163350481,
+        "confident": -4.966894892776371
+      }
+    },
+    "russellmitchell": {
+      "nested": {
+        "possible": -8.048970647606122,
+        "confident": -4.781162251897466
+      },
+      "cross_fitted": {
+        "possible": -7.9900247144793415,
+        "confident": -4.871353297052926
+      }
+    },
+    "santos": {
+      "nested": {
+        "possible": -8.044918183139794,
+        "confident": -4.473332064938513
+      },
+      "cross_fitted": {
+        "possible": -7.811468668932319,
+        "confident": -4.613896281522395
+      }
+    },
+    "shaw": {
+      "nested": {
+        "possible": -8.104948050460637,
+        "confident": -4.493788831291586
+      },
+      "cross_fitted": {
+        "possible": -8.060410445589843,
+        "confident": -4.980174294081791
+      }
+    },
+    "wardbeck": {
+      "nested": {
+        "possible": -7.923916284432696,
+        "confident": -4.616536365655496
+      },
+      "cross_fitted": {
+        "possible": -8.1388608101016,
+        "confident": -4.9036273403058255
+      }
+    },
+    "wheeler": {
+      "nested": {
+        "possible": -8.421053553555472,
+        "confident": -5.535891227147535
+      },
+      "cross_fitted": {
+        "possible": -8.159069439494573,
+        "confident": -4.8560479046475535
+      }
+    },
+    "wilson": {
+      "nested": {
+        "possible": -8.137186802795547,
+        "confident": -5.011485504610545
+      },
+      "cross_fitted": {
+        "possible": -7.925259507999864,
+        "confident": -4.8295400012015515
+      }
+    }
+  },
+  "raw_p_attack_note": 0.6580323143491156
+}

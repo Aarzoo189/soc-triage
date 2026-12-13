@@ -1,0 +1,102 @@
+{
+  "attack_release_modified": "2026-07-31T18:48:31.315Z",
+  "active_techniques": 706,
+  "templates": 165,
+  "alerts": 2655236,
+  "coverage_by_basis": [
+    {
+      "basis": "curated",
+      "templates": 15,
+      "alerts": 1614980,
+      "alert_share": 0.6082246549835871
+    },
+    {
+      "basis": "no_adversary_behaviour",
+      "templates": 134,
+      "alerts": 637230,
+      "alert_share": 0.2399899669935177
+    },
+    {
+      "basis": "wazuh_native",
+      "templates": 16,
+      "alerts": 403026,
+      "alert_share": 0.15178537802289513
+    }
+  ],
+  "distinct_techniques_used": 12,
+  "techniques": [
+    {
+      "technique_id": "T1595.003",
+      "alerts": 1587252,
+      "templates": 4,
+      "name": "Wordlist Scanning"
+    },
+    {
+      "technique_id": "T1078",
+      "alerts": 277040,
+      "templates": 4,
+      "name": "Valid Accounts"
+    },
+    {
+      "technique_id": "T1595.002",
+      "alerts": 149412,
+      "templates": 7,
+      "name": "Vulnerability Scanning"
+    },
+    {
+      "technique_id": "T1055",
+      "alerts": 2606,
+      "templates": 2,
+      "name": "Process Injection"
+    },
+    {
+      "technique_id": "T1190",
+      "alerts": 1146,
+      "templates": 3,
+      "name": "Exploit Public-Facing Application"
+    },
+    {
+      "technique_id": "T1110.001",
+      "alerts": 1086,
+      "templates": 2,
+      "name": "Password Guessing"
+    },
+    {
+      "technique_id": "T1083",
+      "alerts": 730,
+      "templates": 1,
+      "name": "File and Directory Discovery"
+    },
+    {
+      "technique_id": "T1110",
+      "alerts": 83,
+      "templates": 3,
+      "name": "Brute Force"
+    },
+    {
+      "technique_id": "T1548.003",
+      "alerts": 63,
+      "templates": 3,
+      "name": "Sudo and Sudo Caching"
+    },
+    {
+      "technique_id": "T1021",
+      "alerts": 46,
+      "templates": 1,
+      "name": "Remote Services"
+    },
+    {
+      "technique_id": "T1021.004",
+      "alerts": 44,
+      "templates": 1,
+      "name": "SSH"
+    },
+    {
+      "technique_id": "T1046",
+      "alerts": 4,
+      "templates": 3,
+      "name": "Network Service Discovery"
+    }
+  ],
+  "clusters_with_any_mapping": 9
+}

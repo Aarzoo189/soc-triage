@@ -1,0 +1,166 @@
+cluster,n_alerts,dominant_phase,dominant_phase_share,title,signature,component_category
+-1,8407,benign,0.9831,ClamAV database update,,wazuh_rule
+-1,7538,dirb,0.7072,AMiner: New event type.,,log_pattern
+-1,2353,dirb,0.9494,Apache: Attempt to access forbidden file or directory.,,wazuh_rule
+-1,1773,benign,0.9966,AMiner: High entropy in DNS domain.,,log_pattern
+-1,338,dirb,0.9763,Apache: Attempt to access forbidden directory index.,,wazuh_rule
+-1,176,benign,0.9489,AMiner: CPU value deviates from average in monitoring logs.,,system_metric
+-1,166,benign,0.9699,AMiner: CPU value out of expected range in monitoring logs.,,system_metric
+-1,125,benign,0.952,AMiner: New characters in DNS domain.,,log_pattern
+-1,112,benign,1.0,Auditd: SELinux permission check.,,wazuh_rule
+-1,22,privilege_escalation,0.8182,Successful sudo to ROOT executed.,,wazuh_rule
+-1,16,benign,1.0,AMiner: New apparmor parameter combination in Audit logs.,,log_pattern
+-1,13,benign,0.5385,First time user executed sudo.,,wazuh_rule
+-1,8,privilege_escalation,0.625,User successfully changed UID.,,wazuh_rule
+-1,4,benign,1.0,First time this IDS alert is generated.,1:2230027:1,ids_suricata
+-1,4,benign,1.0,Suricata: Alert - SURICATA TLS certificate invalid der,1:2230027:1,ids_suricata
+-1,2,benign,1.0,First time this IDS alert is generated.,1:2014169:4,ids_suricata
+-1,2,benign,1.0,First time this IDS alert is generated.,1:2016150:2,ids_suricata
+-1,2,benign,1.0,Suricata: Alert - ET DNS Query for .su TLD (Soviet Union) Often Malware Related,1:2014169:4,ids_suricata
+-1,2,benign,1.0,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Response),1:2016150:2,ids_suricata
+0,18,service_scans,1.0,Suricata: Alert - SURICATA SMTP no server welcome message,1:2220006:1,ids_suricata
+0,11,service_scans,1.0,First time this IDS alert is generated.,1:2220006:1,ids_suricata
+0,7,service_scans,1.0,IDS event.,1:2220006:1,ids_suricata
+1,18,service_scans,1.0,Suricata: Alert - SURICATA SMTP invalid reply,1:2220000:1,ids_suricata
+1,11,service_scans,1.0,First time this IDS alert is generated.,1:2220000:1,ids_suricata
+1,7,service_scans,1.0,IDS event.,1:2220000:1,ids_suricata
+2,105016,benign,0.9776,Suricata: Alert - SURICATA TLS invalid handshake message,1:2230003:1,ids_suricata
+2,102266,benign,0.9776,IDS event.,1:2230003:1,ids_suricata
+2,1933,benign,0.9757,Multiple IDS alerts for same id.,1:2230003:1,ids_suricata
+2,345,benign,0.9826,Multiple IDS events from same source ip.,1:2230003:1,ids_suricata
+2,343,benign,0.9767,Multiple IDS alerts for same id (ignoring now this id).,1:2230003:1,ids_suricata
+2,165,benign,0.9697,First time this IDS alert is generated.,1:2230003:1,ids_suricata
+2,8,benign,1.0,Multiple IDS events from same source ip (ignoring now this srcip and id).,1:2230003:1,ids_suricata
+3,379,benign,0.971,Suricata: Alert - SURICATA HTTP unable to match response to request,1:2221010:1,ids_suricata
+3,329,benign,0.9726,IDS event.,1:2221010:1,ids_suricata
+3,40,benign,0.95,First time this IDS alert is generated.,1:2221010:1,ids_suricata
+3,10,benign,1.0,Multiple IDS alerts for same id.,1:2221010:1,ids_suricata
+4,12,benign,0.8333,Suricata: Alert - SURICATA HTTP invalid response chunk len,1:2221004:1,ids_suricata
+4,10,benign,0.9,First time this IDS alert is generated.,1:2221004:1,ids_suricata
+4,2,benign,0.5,IDS event.,1:2221004:1,ids_suricata
+5,3422,benign,0.9892,Suricata: Alert - ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management,1:2013504:6,ids_suricata
+5,3167,benign,0.9899,IDS event.,1:2013504:6,ids_suricata
+5,152,benign,1.0,Multiple IDS alerts for same id.,1:2013504:6,ids_suricata
+5,58,benign,0.931,First time this IDS alert is generated.,1:2013504:6,ids_suricata
+5,44,benign,0.9773,Multiple IDS events from same source ip.,1:2013504:6,ids_suricata
+5,1,benign,1.0,Multiple IDS alerts for same id (ignoring now this id).,1:2013504:6,ids_suricata
+6,678,benign,0.9926,PAM: User login failed.,,wazuh_rule
+6,426,benign,0.9765,syslog: User authentication failure.,,wazuh_rule
+6,131,benign,0.771,PAM: Login session opened.,,wazuh_rule
+6,98,benign,0.8367,PAM: Login session closed.,,wazuh_rule
+6,49,benign,1.0,PAM: Multiple failed logins in a small period of time.,,wazuh_rule
+6,46,benign,1.0,sshd: authentication success.,,wazuh_rule
+6,44,service_scans,1.0,sshd: insecure connection attempt (scan).,,wazuh_rule
+7,276855,benign,0.9749,Dovecot Authentication Success.,,wazuh_rule
+7,1103,benign,0.9864,Dovecot Invalid User Login Attempt.,,wazuh_rule
+7,31,benign,1.0,Dovecot brute force attack (multiple auth failures).,,wazuh_rule
+8,1876,dirb,0.9733,Suspicious URL access.,,wazuh_rule
+8,730,dirb,0.9945,Common web attack.,,wazuh_rule
+8,408,benign,0.9044,CMS (WordPress or Joomla) login attempt.,,wazuh_rule
+8,3,wpscan,1.0,CMS (WordPress or Joomla) brute force attempt.,,wazuh_rule
+9,1571313,dirb,0.9832,Web server 400 error code.,,wazuh_rule
+9,121794,dirb,0.9835,Multiple web server 400 error codes from same source ip.,,wazuh_rule
+9,67,wpscan,0.4478,Web server 500 error code (Internal Error).,,wazuh_rule
+10,363,benign,0.9587,AMiner: New user_acct parameter combination in Audit logs.,,log_pattern
+10,309,benign,0.9612,AMiner: New user_auth parameter combination in Audit logs.,,log_pattern
+10,196,benign,0.9439,AMiner: New service_start parameter combination in Audit logs.,,log_pattern
+10,194,benign,0.9588,AMiner: New service_stop parameter combination in Audit logs.,,log_pattern
+10,88,benign,0.7386,AMiner: New user_start parameter combination in Audit logs.,,log_pattern
+10,63,benign,0.8095,AMiner: New user_end parameter combination in Audit logs.,,log_pattern
+10,60,benign,0.95,AMiner: New login parameter combination in Audit logs.,,log_pattern
+10,28,benign,0.5714,AMiner: New user_cmd parameter combination in Audit logs.,,log_pattern
+10,18,benign,1.0,AMiner: New user_login parameter combination in Audit logs.,,log_pattern
+10,9,benign,0.8889,AMiner: New syscall parameter combination in Audit logs.,,log_pattern
+11,77,benign,0.8442,AMiner: New cred_acq parameter combination in Audit logs.,,log_pattern
+11,63,benign,0.8095,AMiner: New cred_disp parameter combination in Audit logs.,,log_pattern
+11,25,benign,0.52,AMiner: New cred_refr parameter combination in Audit logs.,,log_pattern
+12,27342,wpscan,0.9973,AMiner: New request method in Apache Access log.,,log_pattern
+12,10366,dirb,0.9563,AMiner: New characters in Apache Access request.,,log_pattern
+12,3220,dirb,0.9146,AMiner: New status code in Apache Access log.,,log_pattern
+12,162,benign,0.8951,AMiner: Unusual occurrence frequencies of Apache Access request methods.,,log_pattern
+12,110,benign,1.0,AMiner: New characters in Apache Access referer.,,log_pattern
+12,78,benign,0.6154,AMiner: High entropy in Apache Access request.,,log_pattern
+12,25,benign,0.8,AMiner: Unusual occurrence frequencies of Apache Access logs.,,log_pattern
+12,16,benign,1.0,AMiner: High entropy in Apache Access referer.,,log_pattern
+12,16,benign,1.0,AMiner: High entropy in Apache Access user agent.,,log_pattern
+13,1125,benign,0.9502,AMiner: New ip address in DNS logs.,,log_pattern
+13,421,benign,0.9857,AMiner: Unusual occurrence frequencies of DNS log events.,,log_pattern
+13,334,benign,0.985,AMiner: Unusual occurrence frequencies of DNS query IPs.,,log_pattern
+13,297,benign,0.9865,AMiner: Unusual occurrence frequencies of query records in DNS logs.,,log_pattern
+13,126,benign,1.0,AMiner: Unusual occurrence frequencies of DNS query records.,,log_pattern
+13,48,benign,1.0,AMiner: New query record in DNS logs.,,log_pattern
+14,4,benign,1.0,Suricata: Alert - ET DNS Query to a *.pw domain - Likely Hostile,1:2016778:8,ids_suricata
+14,2,benign,1.0,First time this IDS alert is generated.,1:2016778:8,ids_suricata
+14,2,benign,1.0,IDS event.,1:2016778:8,ids_suricata
+15,464,benign,0.9763,Suricata: Alert - ET INFO Observed DNS Query to .cloud TLD,1:2027865:4,ids_suricata
+15,445,benign,0.9753,IDS event.,1:2027865:4,ids_suricata
+15,17,benign,1.0,First time this IDS alert is generated.,1:2027865:4,ids_suricata
+15,2,benign,1.0,Multiple IDS events from same source ip.,1:2027865:4,ids_suricata
+15,1,benign,1.0,Multiple IDS alerts for same id.,1:2027865:4,ids_suricata
+16,48,benign,1.0,Suricata: Alert - ET DNS Query for .cc TLD,1:2027758:5,ids_suricata
+16,44,benign,1.0,IDS event.,1:2027758:5,ids_suricata
+16,4,benign,1.0,First time this IDS alert is generated.,1:2027758:5,ids_suricata
+17,12,benign,1.0,Suricata: Alert - ET INFO TLS Handshake Failure,1:2029340:2,ids_suricata
+17,10,benign,1.0,First time this IDS alert is generated.,1:2029340:2,ids_suricata
+17,2,benign,1.0,IDS event.,1:2029340:2,ids_suricata
+18,85,benign,1.0,Suricata: Alert - ET DNS Query for .to TLD,1:2027757:5,ids_suricata
+18,76,benign,1.0,IDS event.,1:2027757:5,ids_suricata
+18,8,benign,1.0,First time this IDS alert is generated.,1:2027757:5,ids_suricata
+18,1,benign,1.0,Multiple IDS events from same source ip.,1:2027757:5,ids_suricata
+19,47,benign,1.0,Suricata: Alert - ET HUNTING Possible COVID-19 Domain in SSL Certificate M2,1:2029706:4,ids_suricata
+19,42,benign,1.0,IDS event.,1:2029706:4,ids_suricata
+19,4,benign,1.0,First time this IDS alert is generated.,1:2029706:4,ids_suricata
+19,1,benign,1.0,Multiple IDS alerts for same id.,1:2029706:4,ids_suricata
+20,18,service_scans,1.0,Suricata: Alert - SURICATA TLS invalid SSLv2 header,1:2230000:1,ids_suricata
+20,14,service_scans,1.0,First time this IDS alert is generated.,1:2230000:1,ids_suricata
+20,4,service_scans,1.0,IDS event.,1:2230000:1,ids_suricata
+21,105043,benign,0.9773,Suricata: Alert - SURICATA TLS invalid record/traffic,1:2230010:1,ids_suricata
+21,101915,benign,0.9773,IDS event.,1:2230010:1,ids_suricata
+21,1811,benign,0.9757,Multiple IDS events from same source ip.,1:2230010:1,ids_suricata
+21,868,benign,0.9804,Multiple IDS alerts for same id.,1:2230010:1,ids_suricata
+21,192,benign,0.9792,Multiple IDS events from same source ip (ignoring now this srcip and id).,1:2230010:1,ids_suricata
+21,170,benign,0.9647,First time this IDS alert is generated.,1:2230010:1,ids_suricata
+21,130,benign,0.9846,Multiple IDS alerts for same id (ignoring now this id).,1:2230010:1,ids_suricata
+22,19,benign,1.0,Suricata: Alert - ET INFO Suspicious Domain (*.ga) in TLS SNI,1:2025109:4,ids_suricata
+22,10,benign,1.0,IDS event.,1:2025109:4,ids_suricata
+22,9,benign,1.0,First time this IDS alert is generated.,1:2025109:4,ids_suricata
+23,138,service_scans,1.0,Suricata: Alert - ET SCAN Possible Nmap User-Agent Observed,1:2024364:4,ids_suricata
+23,111,service_scans,1.0,IDS event.,1:2024364:4,ids_suricata
+23,20,service_scans,1.0,First time this IDS alert is generated.,1:2024364:4,ids_suricata
+23,4,service_scans,1.0,Multiple IDS alerts for same id.,1:2024364:4,ids_suricata
+23,3,service_scans,1.0,Multiple IDS events from same source ip.,1:2024364:4,ids_suricata
+24,27,benign,1.0,Suricata: Alert - ET HUNTING Suspicious Domain Request for Possible COVID-19 Domain M1,1:2029709:2,ids_suricata
+24,26,benign,1.0,IDS event.,1:2029709:2,ids_suricata
+24,1,benign,1.0,First time this IDS alert is generated.,1:2029709:2,ids_suricata
+25,4,benign,1.0,Suricata: Alert - ET DNS DNS Lookup for localhost.DOMAIN.TLD,1:2011802:6,ids_suricata
+25,3,benign,1.0,IDS event.,1:2011802:6,ids_suricata
+25,1,benign,1.0,First time this IDS alert is generated.,1:2011802:6,ids_suricata
+26,20,benign,1.0,Suricata: Alert - ET INFO DNS Query for Suspicious .ga Domain,1:2025105:4,ids_suricata
+26,11,benign,1.0,IDS event.,1:2025105:4,ids_suricata
+26,9,benign,1.0,First time this IDS alert is generated.,1:2025105:4,ids_suricata
+27,21,benign,1.0,Suricata: Alert - ET HUNTING Suspicious TLS SNI Request for Possible COVID-19 Domain M1,1:2029707:6,ids_suricata
+27,15,benign,1.0,IDS event.,1:2029707:6,ids_suricata
+27,3,benign,1.0,First time this IDS alert is generated.,1:2029707:6,ids_suricata
+27,3,benign,1.0,Multiple IDS events from same source ip.,1:2029707:6,ids_suricata
+28,27,benign,1.0,Suricata: Alert - SURICATA HTTP gzip decompression failed,1:2221001:1,ids_suricata
+28,22,benign,1.0,First time this IDS alert is generated.,1:2221001:1,ids_suricata
+28,5,benign,1.0,IDS event.,1:2221001:1,ids_suricata
+29,10,benign,1.0,Suricata: Alert - ET INFO Session Traversal Utilities for NAT (STUN Binding Request),1:2016149:2,ids_suricata
+29,6,benign,1.0,IDS event.,1:2016149:2,ids_suricata
+29,4,benign,1.0,First time this IDS alert is generated.,1:2016149:2,ids_suricata
+30,91761,benign,0.9889,Suricata: Alert - ET INFO Observed DNS Query to .biz TLD,1:2027863:4,ids_suricata
+30,86535,benign,0.9887,IDS event.,1:2027863:4,ids_suricata
+30,4067,benign,0.9926,Multiple IDS alerts for same id.,1:2027863:4,ids_suricata
+30,991,benign,0.9929,Multiple IDS alerts for same id (ignoring now this id).,1:2027863:4,ids_suricata
+30,152,benign,0.9934,Multiple IDS events from same source ip.,1:2027863:4,ids_suricata
+30,14,benign,1.0,First time this IDS alert is generated.,1:2027863:4,ids_suricata
+30,2,benign,1.0,Multiple IDS events from same source ip (ignoring now this srcip and id).,1:2027863:4,ids_suricata
+31,3,benign,1.0,First time this IDS alert is generated.,1:2240001:1,ids_suricata
+31,3,benign,1.0,Suricata: Alert - SURICATA DNS Unsolicited response,1:2240001:1,ids_suricata
+31,2,benign,1.0,Suricata: Alert - ET SCAN Behavioral Unusual Port 445 traffic Potential Scan or Infection,1:2001569:15,ids_suricata
+31,1,benign,1.0,First time this IDS alert is generated.,1:2001569:15,ids_suricata
+31,1,benign,1.0,IDS event.,1:2001569:15,ids_suricata
+32,9,webshell,0.3333,Suricata: Alert - SURICATA TLS invalid record type,1:2230002:1,ids_suricata
+32,7,dirb,0.2857,First time this IDS alert is generated.,1:2230002:1,ids_suricata
+32,1,webshell,1.0,IDS event.,1:2230002:1,ids_suricata
+32,1,wpscan,1.0,Multiple IDS events from same source ip.,1:2230002:1,ids_suricata

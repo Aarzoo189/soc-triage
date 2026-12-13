@@ -1,0 +1,24 @@
+{
+  "n_templates": 165,
+  "n_alerts": 2655236,
+  "baseline_purity": 0.636531366703374,
+  "ceiling_purity": 0.980860834969095,
+  "selection_rule": "max DBCV in 'embedding' space with >=2 clusters and <1% of alerts as noise",
+  "selected": {
+    "space": "embedding",
+    "min_cluster_size": 3,
+    "min_samples": 1,
+    "dbcv": 0.16776078102111952,
+    "n_clusters": 33,
+    "noise_templates": 19,
+    "noise_alert_share": 0.007932628210825705,
+    "purity": 0.9765148302712084
+  },
+  "umap_params": {
+    "n_neighbors": 30,
+    "min_dist": 0.0,
+    "n_components": 10,
+    "metric": "euclidean",
+    "random_state": 42
+  }
+}

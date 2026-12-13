@@ -1,0 +1,8 @@
+environment,window_hours,aminer_resource_alerts_in_window,aminer_resource_alerts_per_hour_quiet,aminer_alerts_in_window,aminer_alerts_per_hour_quiet,resource_alert_titles_in_window
+fox,0.5888888888888889,1,0.37370138767789524,5,9.886100346751594,AMiner: CPU value deviates from average in monitoring logs.
+harrison,0.6561111111111111,1,0.875878457552275,5,5.8563638044181525,AMiner: CPU value out of expected range in monitoring logs.
+russellmitchell,0.6261111111111111,2,0.25797436379759764,4,6.212882594792142,AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs.
+santos,0.5552777777777778,2,0.2549731193703581,4,8.754077098382295,AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs.
+shaw,0.6691666666666667,2,0.3667632554941018,69,7.779612900192198,AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs.
+wardbeck,0.6755555555555556,2,0.2960351240505288,4,15.571447525057815,AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs.
+wilson,0.4502777777777778,1,0.12678164405270828,3,7.163162888978018,AMiner: CPU value deviates from average in monitoring logs.

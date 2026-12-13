@@ -1,0 +1,103 @@
+cluster,condition,claims_technique_ids,ungrounded_technique_ids,claims_ips,ungrounded_ips,claims_numbers,ungrounded_numbers,mapped_techniques_mentioned,mapped_techniques,ungrounded_detail,fields_complete,grounding_status
+9,rag_first_draft,1,0,3,0,3,0,1,2,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+9,rag_final,1,0,3,0,3,0,1,2,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+9,no_retrieval,2,2,0,0,2,0,0,2,"{""technique_ids"": [""T1203"", ""T1445""], ""ips"": [], ""numbers"": []}",True,
+7,rag_first_draft,2,0,0,0,0,0,2,2,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+7,rag_final,2,0,0,0,0,0,2,2,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+7,no_retrieval,2,1,0,0,0,0,1,2,"{""technique_ids"": [""T1591.002""], ""ips"": [], ""numbers"": []}",True,
+21,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+21,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+21,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+2,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+2,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+2,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1055"", ""T1203""], ""ips"": [], ""numbers"": []}",True,
+30,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+30,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+30,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1041"", ""T1087""], ""ips"": [], ""numbers"": []}",True,
+12,rag_first_draft,1,0,0,0,0,0,1,3,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+12,rag_final,1,0,0,0,0,0,1,3,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+12,no_retrieval,2,2,0,0,0,0,0,3,"{""technique_ids"": [""T1078"", ""T1204""], ""ips"": [], ""numbers"": []}",True,
+-1,rag_first_draft,1,0,0,0,0,0,1,4,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+-1,rag_final,1,0,0,0,0,0,1,4,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+-1,no_retrieval,0,0,0,0,0,0,0,4,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+5,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+5,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+5,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1077"", ""T1086""], ""ips"": [], ""numbers"": []}",True,
+8,rag_first_draft,4,0,0,0,0,0,4,5,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+8,rag_final,4,0,0,0,0,0,4,5,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+8,no_retrieval,0,0,0,0,0,0,0,5,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+13,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+13,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+13,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1041"", ""T1087""], ""ips"": [], ""numbers"": []}",True,
+6,rag_first_draft,2,0,0,0,1,0,2,5,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+6,rag_final,2,0,0,0,1,0,2,5,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+6,no_retrieval,2,1,0,0,0,0,1,5,"{""technique_ids"": [""T1591""], ""ips"": [], ""numbers"": []}",True,
+10,rag_first_draft,1,0,0,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+10,rag_final,1,0,0,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+10,no_retrieval,0,0,0,0,0,0,0,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+15,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+15,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+15,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+3,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+3,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+3,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1074"", ""T1108""], ""ips"": [], ""numbers"": []}",True,
+23,rag_first_draft,1,0,0,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+23,rag_final,1,0,0,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+23,no_retrieval,0,0,0,0,0,0,0,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+18,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+18,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+18,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+11,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+11,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+11,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1078"", ""T1087""], ""ips"": [], ""numbers"": []}",True,
+16,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+16,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+16,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1087"", ""T1218""], ""ips"": [], ""numbers"": []}",True,
+19,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+19,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+19,no_retrieval,3,3,0,0,0,0,0,0,"{""technique_ids"": [""T1108"", ""T1132"", ""T1567""], ""ips"": [], ""numbers"": []}",True,
+24,rag_first_draft,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+24,rag_final,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+24,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1106"", ""T1132""], ""ips"": [], ""numbers"": []}",True,
+28,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+28,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+28,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+27,rag_first_draft,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+27,rag_final,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+27,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+26,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+26,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+26,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1076"", ""T1218""], ""ips"": [], ""numbers"": []}",True,
+22,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+22,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+22,no_retrieval,3,3,0,0,0,0,0,0,"{""technique_ids"": [""T1086"", ""T1207"", ""T1539""], ""ips"": [], ""numbers"": []}",True,
+1,rag_first_draft,0,0,6,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+1,rag_final,0,0,6,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+1,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+0,rag_first_draft,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+0,rag_final,0,0,3,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+0,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+20,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+20,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+20,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+17,rag_first_draft,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+17,rag_final,0,0,1,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+17,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+4,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+4,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+4,no_retrieval,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+29,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+29,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+29,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1016"", ""T1018""], ""ips"": [], ""numbers"": []}",True,
+32,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+32,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+32,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1135"", ""T1407""], ""ips"": [], ""numbers"": []}",True,
+31,rag_first_draft,1,0,3,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+31,rag_final,1,0,3,0,0,0,1,1,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+31,no_retrieval,2,2,0,0,0,0,0,1,"{""technique_ids"": [""T1076"", ""T1200""], ""ips"": [], ""numbers"": []}",True,
+25,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+25,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+25,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1087"", ""T1218""], ""ips"": [], ""numbers"": []}",True,
+14,rag_first_draft,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,
+14,rag_final,0,0,0,0,0,0,0,0,"{""technique_ids"": [], ""ips"": [], ""numbers"": []}",True,passed
+14,no_retrieval,2,2,0,0,0,0,0,0,"{""technique_ids"": [""T1076"", ""T1218""], ""ips"": [], ""numbers"": []}",True,

@@ -1,0 +1,384 @@
+{
+  "cracking_windows": [
+    {
+      "environment": "fox",
+      "window_hours": 0.5888888888888889,
+      "aminer_resource_alerts_in_window": 1,
+      "aminer_resource_alerts_per_hour_quiet": 0.37370138767789524,
+      "aminer_alerts_in_window": 5,
+      "aminer_alerts_per_hour_quiet": 9.886100346751594,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs."
+    },
+    {
+      "environment": "harrison",
+      "window_hours": 0.6561111111111111,
+      "aminer_resource_alerts_in_window": 1,
+      "aminer_resource_alerts_per_hour_quiet": 0.875878457552275,
+      "aminer_alerts_in_window": 5,
+      "aminer_alerts_per_hour_quiet": 5.8563638044181525,
+      "resource_alert_titles_in_window": "AMiner: CPU value out of expected range in monitoring logs."
+    },
+    {
+      "environment": "russellmitchell",
+      "window_hours": 0.6261111111111111,
+      "aminer_resource_alerts_in_window": 2,
+      "aminer_resource_alerts_per_hour_quiet": 0.25797436379759764,
+      "aminer_alerts_in_window": 4,
+      "aminer_alerts_per_hour_quiet": 6.212882594792142,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs."
+    },
+    {
+      "environment": "santos",
+      "window_hours": 0.5552777777777778,
+      "aminer_resource_alerts_in_window": 2,
+      "aminer_resource_alerts_per_hour_quiet": 0.2549731193703581,
+      "aminer_alerts_in_window": 4,
+      "aminer_alerts_per_hour_quiet": 8.754077098382295,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs."
+    },
+    {
+      "environment": "shaw",
+      "window_hours": 0.6691666666666667,
+      "aminer_resource_alerts_in_window": 2,
+      "aminer_resource_alerts_per_hour_quiet": 0.3667632554941018,
+      "aminer_alerts_in_window": 69,
+      "aminer_alerts_per_hour_quiet": 7.779612900192198,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs."
+    },
+    {
+      "environment": "wardbeck",
+      "window_hours": 0.6755555555555556,
+      "aminer_resource_alerts_in_window": 2,
+      "aminer_resource_alerts_per_hour_quiet": 0.2960351240505288,
+      "aminer_alerts_in_window": 4,
+      "aminer_alerts_per_hour_quiet": 15.571447525057815,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs.; AMiner: CPU value out of expected range in monitoring logs."
+    },
+    {
+      "environment": "wilson",
+      "window_hours": 0.4502777777777778,
+      "aminer_resource_alerts_in_window": 1,
+      "aminer_resource_alerts_per_hour_quiet": 0.12678164405270828,
+      "aminer_alerts_in_window": 3,
+      "aminer_alerts_per_hour_quiet": 7.163162888978018,
+      "resource_alert_titles_in_window": "AMiner: CPU value deviates from average in monitoring logs."
+    }
+  ],
+  "aminer_resource_alerts_total": 342,
+  "poisson_refinement": [
+    {
+      "phase": "network_scans",
+      "original": 1615,
+      "ratio5": 859,
+      "ratio5_poisson": 851,
+      "poisson_only": 1323
+    },
+    {
+      "phase": "service_scans",
+      "original": 2464,
+      "ratio5": 2159,
+      "ratio5_poisson": 2062,
+      "poisson_only": 2137
+    },
+    {
+      "phase": "dirb",
+      "original": 1690141,
+      "ratio5": 1688032,
+      "ratio5_poisson": 1687996,
+      "poisson_only": 1689411
+    },
+    {
+      "phase": "wpscan",
+      "original": 55609,
+      "ratio5": 55511,
+      "ratio5_poisson": 55474,
+      "poisson_only": 55517
+    },
+    {
+      "phase": "webshell",
+      "original": 127,
+      "ratio5": 80,
+      "ratio5_poisson": 54,
+      "poisson_only": 54
+    },
+    {
+      "phase": "cracking",
+      "original": 5359,
+      "ratio5": 162,
+      "ratio5_poisson": 114,
+      "poisson_only": 4416
+    },
+    {
+      "phase": "reverse_shell",
+      "original": 82,
+      "ratio5": 12,
+      "ratio5_poisson": 0,
+      "poisson_only": 0
+    },
+    {
+      "phase": "privilege_escalation",
+      "original": 371,
+      "ratio5": 317,
+      "ratio5_poisson": 197,
+      "poisson_only": 221
+    },
+    {
+      "phase": "service_stop",
+      "original": 21,
+      "ratio5": 21,
+      "ratio5_poisson": 0,
+      "poisson_only": 0
+    },
+    {
+      "phase": "dnsteal",
+      "original": 8630,
+      "ratio5": 44,
+      "ratio5_poisson": 27,
+      "poisson_only": 7600
+    },
+    {
+      "phase": "all late-stage",
+      "original": 14590,
+      "ratio5": 636,
+      "ratio5_poisson": 392,
+      "poisson_only": 12291
+    }
+  ],
+  "stage_weights": [
+    {
+      "weights": "paper (0.25 / 0.6 / 1.0)",
+      "critical": 2456,
+      "high": 1516,
+      "high_critical": 3972,
+      "late_in_hc": 361,
+      "hc_precision_late": 0.09088620342396778,
+      "hc_recall_late": 0.5676100628930818,
+      "hc_true_benign": 3503,
+      "hc_true_recon": 108,
+      "hc_true_foothold": 77,
+      "hc_true_objective": 284
+    },
+    {
+      "weights": "reconnaissance 0.1",
+      "critical": 2434,
+      "high": 1456,
+      "high_critical": 3890,
+      "late_in_hc": 359,
+      "hc_precision_late": 0.0922879177377892,
+      "hc_recall_late": 0.5644654088050315,
+      "hc_true_benign": 3439,
+      "hc_true_recon": 92,
+      "hc_true_foothold": 75,
+      "hc_true_objective": 284
+    },
+    {
+      "weights": "reconnaissance 0.4",
+      "critical": 2481,
+      "high": 1656,
+      "high_critical": 4137,
+      "late_in_hc": 365,
+      "hc_precision_late": 0.08822818467488518,
+      "hc_recall_late": 0.5738993710691824,
+      "hc_true_benign": 3636,
+      "hc_true_recon": 136,
+      "hc_true_foothold": 80,
+      "hc_true_objective": 285
+    },
+    {
+      "weights": "foothold 0.5",
+      "critical": 2443,
+      "high": 608,
+      "high_critical": 3051,
+      "late_in_hc": 317,
+      "hc_precision_late": 0.10390036053752869,
+      "hc_recall_late": 0.49842767295597484,
+      "hc_true_benign": 2657,
+      "hc_true_recon": 77,
+      "hc_true_foothold": 33,
+      "hc_true_objective": 284
+    },
+    {
+      "weights": "foothold 0.7",
+      "critical": 2475,
+      "high": 1577,
+      "high_critical": 4052,
+      "late_in_hc": 363,
+      "hc_precision_late": 0.08958538993089832,
+      "hc_recall_late": 0.5707547169811321,
+      "hc_true_benign": 3577,
+      "hc_true_recon": 112,
+      "hc_true_foothold": 79,
+      "hc_true_objective": 284
+    },
+    {
+      "weights": "objective 0.8",
+      "critical": 0,
+      "high": 3930,
+      "high_critical": 3930,
+      "late_in_hc": 361,
+      "hc_precision_late": 0.09185750636132316,
+      "hc_recall_late": 0.5676100628930818,
+      "hc_true_benign": 3479,
+      "hc_true_recon": 90,
+      "hc_true_foothold": 77,
+      "hc_true_objective": 284
+    },
+    {
+      "weights": "equal for foothold and objective (0.25 / 0.8 / 0.8)",
+      "critical": 20,
+      "high": 4044,
+      "high_critical": 4064,
+      "late_in_hc": 364,
+      "hc_precision_late": 0.08956692913385826,
+      "hc_recall_late": 0.5723270440251572,
+      "hc_true_benign": 3600,
+      "hc_true_recon": 100,
+      "hc_true_foothold": 79,
+      "hc_true_objective": 285
+    }
+  ],
+  "env_intervals": [
+    {
+      "model": "v1 (28 features)",
+      "labels": "original",
+      "pr_auc_wo_scans": 0.12953594083120437,
+      "pr_auc_ci_low": 0.09014749185399935,
+      "pr_auc_ci_high": 0.2057435451542965,
+      "hc_recall_late": 0.042700479780671693,
+      "hc_recall_ci_low": 0.01860129313669302,
+      "hc_recall_ci_high": 0.09094052138083188
+    },
+    {
+      "model": "v1 (28 features)",
+      "labels": "refined",
+      "pr_auc_wo_scans": 0.35844357007504124,
+      "pr_auc_ci_low": 0.23473885849962706,
+      "pr_auc_ci_high": 0.6101053435541866,
+      "hc_recall_late": 0.360062893081761,
+      "hc_recall_ci_low": 0.23538933160365705,
+      "hc_recall_ci_high": 0.5324120663216408
+    },
+    {
+      "model": "v2 (50 features)",
+      "labels": "original",
+      "pr_auc_wo_scans": 0.14752557232380265,
+      "pr_auc_ci_low": 0.10478515506205241,
+      "pr_auc_ci_high": 0.21892926040998983,
+      "hc_recall_late": 0.04372858122001371,
+      "hc_recall_ci_low": 0.02193757933163206,
+      "hc_recall_ci_high": 0.0956017668122266
+    },
+    {
+      "model": "v2 (50 features)",
+      "labels": "refined",
+      "pr_auc_wo_scans": 0.44804354755640846,
+      "pr_auc_ci_low": 0.30690021585642374,
+      "pr_auc_ci_high": 0.680805470389484,
+      "hc_recall_late": 0.44339622641509435,
+      "hc_recall_ci_low": 0.34492350486787204,
+      "hc_recall_ci_high": 0.6108002683534599
+    },
+    {
+      "model": "v2 trained on refined labels",
+      "labels": "original",
+      "pr_auc_wo_scans": 0.17666621416613815,
+      "pr_auc_ci_low": 0.14364425797310829,
+      "pr_auc_ci_high": 0.23607562224568793,
+      "hc_recall_late": 0.026456477039067856,
+      "hc_recall_ci_low": 0.016645590575406963,
+      "hc_recall_ci_high": 0.051973990273934206
+    },
+    {
+      "model": "v2 trained on refined labels",
+      "labels": "refined",
+      "pr_auc_wo_scans": 0.5636896592562499,
+      "pr_auc_ci_low": 0.40424591824576,
+      "pr_auc_ci_high": 0.7928288002865818,
+      "hc_recall_late": 0.5676100628930818,
+      "hc_recall_ci_low": 0.4783561769829346,
+      "hc_recall_ci_high": 0.7413646601146602
+    }
+  ],
+  "wazuh_ties": [
+    {
+      "model": "v1 (28 features)",
+      "labels": "original",
+      "K": 7656,
+      "single_draw_used_in_paper": 23,
+      "mean_of_20_draws": 21.3,
+      "min": 17,
+      "max": 27
+    },
+    {
+      "model": "v1 (28 features)",
+      "labels": "refined",
+      "K": 7656,
+      "single_draw_used_in_paper": 5,
+      "mean_of_20_draws": 5.4,
+      "min": 4,
+      "max": 7
+    },
+    {
+      "model": "v2 (50 features)",
+      "labels": "original",
+      "K": 8301,
+      "single_draw_used_in_paper": 24,
+      "mean_of_20_draws": 22.05,
+      "min": 17,
+      "max": 28
+    },
+    {
+      "model": "v2 (50 features)",
+      "labels": "refined",
+      "K": 8301,
+      "single_draw_used_in_paper": 6,
+      "mean_of_20_draws": 5.65,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "model": "v2 trained on refined labels",
+      "labels": "original",
+      "K": 3972,
+      "single_draw_used_in_paper": 17,
+      "mean_of_20_draws": 18.4,
+      "min": 16,
+      "max": 22
+    },
+    {
+      "model": "v2 trained on refined labels",
+      "labels": "refined",
+      "K": 3972,
+      "single_draw_used_in_paper": 4,
+      "mean_of_20_draws": 4.45,
+      "min": 4,
+      "max": 6
+    }
+  ],
+  "paired_threshold": [
+    {
+      "trained with": "threshold 2",
+      "difference_pr_auc_wo_scans": 0.024879155649612877,
+      "ci_low": -0.0047703549334238765,
+      "ci_high": 0.04531820545606036,
+      "environments_better": 5,
+      "environments": 8
+    },
+    {
+      "trained with": "threshold 5",
+      "difference_pr_auc_wo_scans": 0.029140641842335502,
+      "ci_low": -0.03481611531461723,
+      "ci_high": 0.06884406507144192,
+      "environments_better": 5,
+      "environments": 8
+    },
+    {
+      "trained with": "threshold 10",
+      "difference_pr_auc_wo_scans": 0.00794503213450029,
+      "ci_low": -0.043485710193570726,
+      "ci_high": 0.03992994413905047,
+      "environments_better": 5,
+      "environments": 8
+    }
+  ]
+}

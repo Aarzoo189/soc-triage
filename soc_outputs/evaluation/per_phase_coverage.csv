@@ -1,0 +1,17 @@
+attack_phase,alerts,clusters_dominated,share_in_own_clusters
+dirb,1690141,2,0.9864496512421153
+benign,890817,25,0.9848622107570916
+wpscan,54928,1,0.4978881444800466
+dnsteal,8630,0,0.0
+cracking,5359,0,0.0
+service_scans,2193,4,0.17510259917920656
+network_scans,1576,0,0.0
+wpscan|dirb,681,0,0.0
+privilege_escalation,352,0,0.0
+service_scans|dirb,271,0,0.0
+webshell,121,1,0.049586776859504134
+reverse_shell,82,0,0.0
+network_scans|service_scans,39,0,0.0
+service_stop,21,0,0.0
+reverse_shell|privilege_escalation,19,0,0.0
+webshell|cracking,6,0,0.0

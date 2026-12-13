@@ -1,0 +1,19 @@
+[server]
+headless = true
+# The file watcher walks every imported module; sentence-transformers' lazy imports make it
+# try (and fail) to load hundreds of optional vision modules, freezing the Ask page.
+fileWatcherType = "none"
+# Upload & Analyze: per-file limit in MB (keep equal to MAX_FILE_MB in upload/config.py)
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Dark console theme. Blue is the interface colour; red is reserved for the critical tier.
+base = "dark"
+primaryColor = "#4E8FD1"
+backgroundColor = "#0F1419"
+secondaryBackgroundColor = "#1A2129"
+textColor = "#E6E9ED"
+font = "sans-serif"

@@ -1,0 +1,12 @@
+phase,original,ratio5,ratio5_poisson,poisson_only
+network_scans,1615,859,851,1323
+service_scans,2464,2159,2062,2137
+dirb,1690141,1688032,1687996,1689411
+wpscan,55609,55511,55474,55517
+webshell,127,80,54,54
+cracking,5359,162,114,4416
+reverse_shell,82,12,0,0
+privilege_escalation,371,317,197,221
+service_stop,21,21,0,0
+dnsteal,8630,44,27,7600
+all late-stage,14590,636,392,12291
